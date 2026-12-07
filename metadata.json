@@ -1,0 +1,6 @@
+{
+  "name": "CryptoLearn UK",
+  "description": "A free, non-commercial educational web app teaching everyday UK learners how cryptocurrency works in plain English, with GBP historical data and UK safety resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
